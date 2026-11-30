@@ -62,6 +62,19 @@ SDK's Neighborhood tools. Without the DLL the tool shows "xbdm.dll not found!!!"
   is started.
 - **Stop** in the main menu stops or resumes the console (`DmStop`/`DmGo`) and toggles its caption.
 
+## Credits
+
+XCE Tools 2.0 is the work of its original developer. The released `XCE_Tools2.exe` names no author, so:
+Credit to the respective original creator(s).
+
+## Disclaimer
+
+This project is intended for educational, research, preservation, and development purposes. Users are responsible for complying with applicable laws and respecting intellectual property rights.
+
+## Contact
+
+If there is a problem, contact us at gamepreservationhq@gmail.com.
+
 ## License
 
 GNU Affero General Public License v3.0, see `LICENSE`.
