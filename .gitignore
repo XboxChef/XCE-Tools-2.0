@@ -1,0 +1,25 @@
+# C++Builder build output and IDE state
+Win32/
+Win64/
+__history/
+__recovery/
+*.local
+*.identcache
+*.stat
+*.dsk
+*.~*
+*.res
+!Trainer_Tools2.res
+*.obj
+*.tds
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.map
+*.pch
+*.#00
+
+# Win32 port build output (build_win32port.cmd); the generated form loaders are rebuilt from the .dfm files
+/win32port/build/
+/win32port/gen/

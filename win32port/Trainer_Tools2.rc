@@ -1,0 +1,2 @@
+// Resources for the Win32 port build (build_win32port.cmd).
+MAINICON ICON "Trainer_Tools2.ico"
